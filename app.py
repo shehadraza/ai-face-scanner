@@ -183,10 +183,22 @@ h3 {
 }
 
 div[data-testid="stFileUploader"] {
-    background: #F5F0E8;
-    border: 1px dashed #A48DBB;
+    background: #F3EBDD;
+    border: 1px solid #D8C8B5;
     border-radius: 18px;
-    padding: 15px;
+    padding: 18px;
+}
+
+div[data-testid="stFileUploader"]:hover {
+    background: #EDE1CF;
+    border-color: #8065A8;
+}
+
+div[data-testid="stFileUploader"] button {
+    background: #E8DCC9 !important;
+    color: #39265E !important;
+    border: 1px solid #CDBBDA !important;
+    border-radius: 10px !important;
 }
 
 .result {
